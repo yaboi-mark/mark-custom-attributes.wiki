@@ -13,4 +13,5 @@ note: some attributes may be modified over time. changes _should_ be made under 
     * `direction` decreasing this decreases the overall velocity of the self knockback, and the closer to zero this is, the more of that knockback is done vertically. this can be set to a negative integer. positive numbers send the user forwards.
     * `strength` an overall multiplier to the knockback, can be set to negative.
     * `onhit` setting this to zero makes the knockback happen when the user fires the weapon. setting this to one makes the knockback happen whenever the weapon registers damage as being dealt.
+* requires [tf2 custom attributes starter pack gamedata](https://github.com/nosoop/SM-TFCustomAttributeStarterPack/tree/master/gamedata)
 * note to self: fix this spaghet
